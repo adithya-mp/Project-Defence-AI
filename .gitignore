@@ -1,0 +1,34 @@
+# Python / Virtual Environment
+backend/venv/
+*.pyc
+__pycache__/
+.pytest_cache/
+backend/__pycache__/
+backend/.pytest_cache/
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+
+# Local databases
+*.db
+backend/*.db
+project_defense.db
+
+# Environment variables & Secrets
+.env
+frontend/.env
+backend/.env
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS generated
+.DS_Store
+Thumbs.db
