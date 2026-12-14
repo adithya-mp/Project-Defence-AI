@@ -87,7 +87,18 @@ def fetch_repo_meta(owner: str, repo: str) -> Dict[str, Any]:
     return make_github_request(url)
 
 def fetch_repo_tree(owner: str, repo: str, branch: str) -> List[Dict[str, Any]]:
-    url = f"https://api.github.com/repos/{owner}/{repo}/git/trees/{branch}?recursive=1"
+    # 1. Resolve branch to get explicit tree SHA (avoids GitHub 504 Gateway Timeout on trees/{branch} resolution)
+    tree_sha = branch
+    try:
+        branch_url = f"https://api.github.com/repos/{owner}/{repo}/branches/{branch}"
+        branch_data = make_github_request(branch_url)
+        resolved_sha = branch_data.get("commit", {}).get("commit", {}).get("tree", {}).get("sha")
+        if resolved_sha:
+            tree_sha = resolved_sha
+    except Exception as e:
+        print(f"Failed to resolve branch {branch} tree SHA: {e}. Falling back to branch name.")
+
+    url = f"https://api.github.com/repos/{owner}/{repo}/git/trees/{tree_sha}?recursive=1"
     data = make_github_request(url)
     return data.get("tree", [])
 

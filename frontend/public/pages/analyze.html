@@ -1,0 +1,73 @@
+<div class="page-shell">
+  <div id="navbar-slot"></div>
+
+  <div class="workspace-body">
+    <div id="sidebar-slot"></div>
+
+    <main class="workspace-main">
+      <div class="container-max-3xl">
+        <div style="margin-bottom: 2rem;">
+          <h1 class="page-title">Analyze New Project</h1>
+          <p class="text-slate-400" style="font-size: 0.875rem; margin-top: 0.25rem;">
+            Parse a public GitHub repository structure to generate your defense materials.
+          </p>
+        </div>
+
+        <!-- Form Card -->
+        <div id="analyze-form-card" class="glass-panel" style="padding: 2rem; border-radius: 1rem;">
+          <form id="analyze-form" class="space-y-6">
+            <div id="analyze-error" class="alert-error hidden"></div>
+
+            <div>
+              <label for="analyze-repo-url" class="form-label" style="font-weight: 600;">GitHub Repository URL</label>
+              <div class="input-group" style="margin-top: 0.5rem;">
+                <span class="input-icon icon-md" data-icon="github"></span>
+                <input
+                  type="text"
+                  id="analyze-repo-url"
+                  class="form-input form-input-with-icon"
+                  placeholder="https://github.com/username/repository-name"
+                  required
+                />
+              </div>
+              <span class="text-slate-500" style="font-size: 10px; margin-top: 0.25rem; display: block; padding-left: 0.25rem;">
+                Supports: `https://github.com/owner/repo`, `owner/repo`, or `git@github.com:owner/repo.git` formats
+              </span>
+            </div>
+
+            <div>
+              <label for="analyze-proj-name" class="form-label" style="font-weight: 600;">Project Display Name</label>
+              <input
+                type="text"
+                id="analyze-proj-name"
+                class="form-input"
+                placeholder="E.g., Final Year Portal"
+                required
+              />
+            </div>
+
+            <div class="flex justify-end" style="border-top: 1px solid rgba(255,255,255,0.05); padding-top: 1.5rem;">
+              <button type="submit" class="btn btn-primary btn-md">
+                <span>Analyze Repository</span>
+                <span data-icon="arrow-right" class="icon-md"></span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Progress Card -->
+        <div id="analyze-progress-card" class="glass-panel hidden text-center flex flex-col items-center" style="padding: 3rem 2rem; border-radius: 1rem;">
+          <div class="icon-box icon-box-indigo animate-pulse" style="width: 4rem; height: 4rem; border: 1px solid rgba(99,102,241,0.2);">
+            <span data-icon="cpu" class="icon-2xl"></span>
+          </div>
+          <h3 class="text-white" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem;">Analyzing Repository Structure</h3>
+          <p class="text-slate-400" style="font-size: 0.875rem; max-width: 24rem; margin-bottom: 2rem; line-height: 1.6;">
+            Please hold on while we fetch file nodes and catalog tech stack blueprints.
+          </p>
+
+          <div id="analyze-steps-list" class="surface-inset space-y-3 text-left" style="width: 100%; max-width: 28rem; padding: 1rem;"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>

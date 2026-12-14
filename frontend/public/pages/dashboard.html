@@ -1,0 +1,37 @@
+<div class="page-shell">
+  <div id="navbar-slot"></div>
+
+  <div class="workspace-body">
+    <div id="sidebar-slot"></div>
+
+    <main class="workspace-main">
+      <!-- Header -->
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Project Dashboard</h1>
+          <p class="text-slate-400" style="font-size: 0.875rem; margin-top: 0.25rem;">
+            Monitor and prepare your repository defenses.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <button type="button" id="dashboard-clear-btn" class="btn btn-danger btn-md hidden">
+            <span data-icon="trash-2" class="icon-md"></span>
+            <span>Clear Projects</span>
+          </button>
+
+          <a href="/analyze" data-link class="btn btn-primary btn-md">
+            <span data-icon="plus" class="icon-md"></span>
+            <span>Analyze New Project</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Stats Cards -->
+      <div id="dashboard-stats" class="stats-grid"></div>
+
+      <!-- Main Body -->
+      <div id="dashboard-content"></div>
+    </main>
+  </div>
+</div>

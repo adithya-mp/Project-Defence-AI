@@ -1,0 +1,77 @@
+/* ============================================================
+   Project Defense AI — Print / Export PDF Styles
+   ============================================================ */
+
+@media print {
+  html, body, .page-shell {
+    background-color: #ffffff !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+  }
+
+  nav, aside, button, select,
+  .no-print, .navbar, .sidebar,
+  #navbar-slot, #sidebar-slot,
+  input, textarea, .modal-backdrop, .toast-container,
+  .action-buttons-row {
+    display: none !important;
+  }
+
+  .workspace-body,
+  .workspace-main,
+  .container-max-4xl,
+  .container-max-5xl {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: transparent !important;
+    display: block !important;
+  }
+
+  .screen-only {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+    color: #000000 !important;
+    background: #ffffff !important;
+    padding: 1rem !important;
+  }
+
+  .glass-panel,
+  .accordion-card {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    border-radius: 8px !important;
+    padding: 12px !important;
+    margin-bottom: 12px !important;
+  }
+
+  h1, h2, h3, h4 {
+    color: #000000 !important;
+    page-break-after: avoid;
+  }
+
+  .print-card {
+    page-break-inside: avoid !important;
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    color: #000000 !important;
+    padding: 0.75rem !important;
+    border-radius: 0.5rem !important;
+  }
+
+  .page-break {
+    page-break-before: always !important;
+  }
+
+  p, span, li, blockquote, div {
+    color: #1a1a1a !important;
+  }
+}

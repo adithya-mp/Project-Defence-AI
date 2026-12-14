@@ -1,0 +1,64 @@
+<div class="auth-wrapper">
+  <div class="glow-orb-indigo"></div>
+
+  <div class="auth-container">
+    <a href="/" data-link class="flex justify-center items-center gap-2" style="margin-bottom: 1.5rem;">
+      <div class="brand-badge">
+        <span data-icon="shield" class="icon-xl"></span>
+      </div>
+      <span class="brand-text" style="font-size: 1.5rem;">
+        Project Defense <span class="text-gradient" style="font-weight: 800;">AI</span>
+      </span>
+    </a>
+    <h2 class="text-center text-white" style="font-size: 1.875rem; font-weight: 800;">Welcome back</h2>
+    <p class="text-center text-slate-400" style="font-size: 0.875rem; margin-top: 0.5rem;">
+      Or <a href="/signup" data-link class="text-indigo-400" style="font-weight: 600;">create a free account</a>
+    </p>
+
+    <div class="glass-panel auth-card">
+      <form id="login-form" class="space-y-6">
+        <div id="login-error" class="alert-error hidden">
+          <span data-icon="alert-circle" class="icon-lg text-red-400"></span>
+          <span id="login-error-text"></span>
+        </div>
+
+        <div>
+          <label for="login-email" class="form-label">Email address</label>
+          <div class="input-group">
+            <span class="input-icon icon-md" data-icon="mail"></span>
+            <input
+              id="login-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              class="form-input form-input-with-icon"
+              placeholder="name@university.edu"
+            />
+          </div>
+        </div>
+
+        <div>
+          <label for="login-password" class="form-label">Password</label>
+          <div class="input-group">
+            <span class="input-icon icon-md" data-icon="lock"></span>
+            <input
+              id="login-password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+              class="form-input form-input-with-icon"
+              placeholder="••••••••"
+            />
+          </div>
+        </div>
+
+        <button type="submit" id="login-submit-btn" class="btn btn-primary btn-md" style="width: 100%; padding: 0.8rem 1rem;">
+          <span>Sign In</span>
+          <span data-icon="arrow-right" class="icon-md"></span>
+        </button>
+      </form>
+    </div>
+  </div>
+</div>

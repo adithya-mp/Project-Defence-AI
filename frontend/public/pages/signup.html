@@ -1,0 +1,92 @@
+<div class="auth-wrapper">
+  <div class="glow-orb-indigo"></div>
+
+  <div class="auth-container">
+    <a href="/" data-link class="flex justify-center items-center gap-2" style="margin-bottom: 1.5rem;">
+      <div class="brand-badge">
+        <span data-icon="shield" class="icon-xl"></span>
+      </div>
+      <span class="brand-text" style="font-size: 1.5rem;">
+        Project Defense <span class="text-gradient" style="font-weight: 800;">AI</span>
+      </span>
+    </a>
+    <h2 class="text-center text-white" style="font-size: 1.875rem; font-weight: 800;">Create your account</h2>
+    <p class="text-center text-slate-400" style="font-size: 0.875rem; margin-top: 0.5rem;">
+      Already have an account? <a href="/login" data-link class="text-indigo-400" style="font-weight: 600;">Sign In</a>
+    </p>
+
+    <div class="glass-panel auth-card">
+      <form id="signup-form" class="space-y-5">
+        <div id="signup-error" class="alert-error hidden">
+          <span data-icon="alert-circle" class="icon-lg text-red-400"></span>
+          <span id="signup-error-text"></span>
+        </div>
+
+        <div>
+          <label for="signup-name" class="form-label">Full Name</label>
+          <div class="input-group">
+            <span class="input-icon icon-md" data-icon="user"></span>
+            <input
+              id="signup-name"
+              name="name"
+              type="text"
+              required
+              class="form-input form-input-with-icon"
+              placeholder="Alex Johnson"
+            />
+          </div>
+        </div>
+
+        <div>
+          <label for="signup-email" class="form-label">Email address</label>
+          <div class="input-group">
+            <span class="input-icon icon-md" data-icon="mail"></span>
+            <input
+              id="signup-email"
+              name="email"
+              type="email"
+              required
+              class="form-input form-input-with-icon"
+              placeholder="name@university.edu"
+            />
+          </div>
+        </div>
+
+        <div>
+          <label for="signup-password" class="form-label">Password</label>
+          <div class="input-group">
+            <span class="input-icon icon-md" data-icon="lock"></span>
+            <input
+              id="signup-password"
+              name="password"
+              type="password"
+              required
+              class="form-input form-input-with-icon"
+              placeholder="••••••••"
+            />
+          </div>
+        </div>
+
+        <div>
+          <label for="signup-confirm-password" class="form-label">Confirm Password</label>
+          <div class="input-group">
+            <span class="input-icon icon-md" data-icon="lock"></span>
+            <input
+              id="signup-confirm-password"
+              name="confirmPassword"
+              type="password"
+              required
+              class="form-input form-input-with-icon"
+              placeholder="••••••••"
+            />
+          </div>
+        </div>
+
+        <button type="submit" id="signup-submit-btn" class="btn btn-primary btn-md" style="width: 100%; padding: 0.8rem 1rem;">
+          <span>Create Account</span>
+          <span data-icon="arrow-right" class="icon-md"></span>
+        </button>
+      </form>
+    </div>
+  </div>
+</div>

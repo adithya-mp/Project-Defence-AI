@@ -5,7 +5,8 @@
 **An AI-powered toolkit that helps engineering students ace their final-year project presentations, viva, and code walkthroughs.**
 
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.111+-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
-[![React](https://img.shields.io/badge/React-18+-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
+[![Vanilla JS](https://img.shields.io/badge/Vanilla_JS-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![HTML5 & CSS3](https://img.shields.io/badge/HTML5_%26_CSS3-Pure-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![Gemini AI](https://img.shields.io/badge/Gemini_AI-Pro-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev)
 [![SQLite](https://img.shields.io/badge/SQLite-3.x-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://sqlite.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
@@ -46,11 +47,10 @@ Project Defense AI is a **9-phase** full-stack application designed for engineer
 - **[passlib](https://passlib.readthedocs.io)** — Password hashing (bcrypt)
 
 ### Frontend
-- **[React 18](https://react.dev)** — Component-based UI
-- **[Vite](https://vitejs.dev)** — Lightning-fast dev server
-- **[React Router v6](https://reactrouter.com)** — Client-side routing
-- **[Lucide React](https://lucide.dev)** — Consistent icon set
-- **[Tailwind CSS](https://tailwindcss.com)** — Utility-first styling with custom dark/light theme
+- **[HTML5 Templates](https://developer.mozilla.org/en-US/docs/Web/HTML)** — Modular page and component templates under `public/`
+- **[Pure CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS)** — Custom design system (`base.css`, `components.css`, `pages.css`, `themes.css`, `print.css`) with dark/light mode
+- **[Vanilla ES6+ JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)** — Custom History API SPA router, auth/toast state managers, and inline SVG icon helpers
+- **[Vite](https://vitejs.dev)** — Lightning-fast dev server and production bundler
 
 ---
 
@@ -64,41 +64,35 @@ unix.project/
 │   ├── database.py             # SQLAlchemy engine & session
 │   ├── models/                 # ORM table models
 │   │   ├── user.py
-│   │   ├── project.py
-│   │   ├── viva.py
+│   │   └── project.py
+│   ├── routers/                # API route handlers
+│   │   ├── auth.py             # POST /auth/register, /auth/login
+│   │   ├── repo.py             # GitHub repo analysis endpoints
+│   │   ├── viva.py             # Viva Q&A and evaluation
 │   │   ├── presentation.py
 │   │   └── score.py
-│   ├── routers/                # API route handlers
-│   │   ├── auth_router.py      # POST /auth/register, /auth/login
-│   │   ├── repo_router.py      # GitHub repo analysis endpoints
-│   │   ├── viva_router.py      # Viva Q&A and evaluation
-│   │   ├── presentation_router.py
-│   │   └── score_router.py
 │   ├── schemas/                # Pydantic request/response models
 │   ├── services/               # Business logic (AI, GitHub)
 │   └── requirements.txt
 │
-├── frontend/                   # React + Vite frontend
+├── frontend/                   # Pure HTML / CSS / Vanilla JS + Vite frontend
+│   ├── index.html              # SPA shell & stylesheet links
+│   ├── public/
+│   │   ├── components/         # navbar.html, sidebar.html
+│   │   └── pages/              # Modular HTML templates for all 11 routes
 │   ├── src/
-│   │   ├── pages/              # Page-level components
-│   │   │   ├── HomePage.jsx
-│   │   │   ├── DashboardPage.jsx
-│   │   │   ├── ProjectReportPage.jsx
-│   │   │   ├── CodeExplanationPage.jsx
-│   │   │   ├── VivaPracticePage.jsx
-│   │   │   ├── PresentationScriptPage.jsx
-│   │   │   └── ProjectScorePage.jsx
-│   │   ├── components/         # Shared components
-│   │   │   ├── Navbar.jsx      # With dark/light mode toggle
-│   │   │   └── Sidebar.jsx
-│   │   ├── context/
-│   │   │   └── ToastContext.jsx # Global toast notification system
-│   │   ├── services/
-│   │   │   └── api.js          # Centralised API client
-│   │   └── index.css           # Global styles + print media queries
+│   │   ├── css/                # base.css, components.css, pages.css, themes.css, print.css
+│   │   └── js/
+│   │       ├── main.js         # Application entry point
+│   │       ├── router.js       # Client-side History router & route guard
+│   │       ├── components/     # navbar.js, sidebar.js
+│   │       ├── pages/          # Page controllers (landing, dashboard, report, viva, etc.)
+│   │       ├── services/       # api.js, demoData.js
+│   │       ├── state/          # auth.js, toast.js
+│   │       └── utils/          # dom.js, icons.js
 │   └── package.json
 │
-├── .env.example                # Environment variable template
+├── .env                        # Environment variables
 └── README.md
 ```
 

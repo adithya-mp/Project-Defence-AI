@@ -1,0 +1,232 @@
+/* ============================================================
+   Project Defense AI — Light Mode Theme Overrides
+   ============================================================ */
+
+.light body,
+.light .page-shell,
+.light .auth-wrapper {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+.light .glass-panel,
+.light .features-tab-panel,
+.light .features-detail-panel,
+.light .modal-box {
+  background: rgba(255, 255, 255, 0.88) !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  color: #0f172a !important;
+  box-shadow: 0 4px 15px -3px rgba(0, 0, 0, 0.04) !important;
+}
+
+.light .glass-panel-hover:hover {
+  background: rgba(255, 255, 255, 0.98) !important;
+  border-color: rgba(99, 102, 241, 0.25) !important;
+  box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.08) !important;
+}
+
+.light h1,
+.light h2,
+.light h3,
+.light h4,
+.light h5,
+.light h6,
+.light .brand-text,
+.light .page-title,
+.light .section-title,
+.light .hero-title,
+.light .stat-value,
+.light .sidebar-user-name,
+.light .text-white {
+  color: #0f172a !important;
+}
+
+.light .text-gradient {
+  color: transparent !important;
+}
+
+.light .hero-subtitle,
+.light .text-slate-100,
+.light .text-slate-200,
+.light .text-slate-300,
+.light .nav-link,
+.light .nav-dashboard-link,
+.light .nav-mobile-link,
+.light .form-label {
+  color: #334155 !important;
+}
+
+.light .text-slate-400,
+.light .section-subtitle,
+.light .stat-label,
+.light .sidebar-user-email,
+.light .nav-user-greeting {
+  color: #64748b !important;
+}
+
+.light .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+.light .navbar,
+.light .sidebar {
+  background-color: rgba(255, 255, 255, 0.88) !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+.light .nav-mobile-drawer {
+  background-color: rgba(255, 255, 255, 0.96) !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+.light .landing-section-tinted,
+.light .site-footer,
+.light .sidebar-profile,
+.light .sidebar-footer,
+.light .table-header-bar,
+.light .code-preview-box,
+.light .bullet-card,
+.light .checklist-row,
+.light .surface-inset,
+.light .surface-card,
+.light .surface-subtle,
+.light .quote-box,
+.light .accordion-pending,
+.light .filter-pill-group {
+  background-color: #f1f5f9 !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+.light .surface-highlight {
+  background-color: rgba(99, 102, 241, 0.06) !important;
+  border-color: rgba(99, 102, 241, 0.15) !important;
+}
+
+.light .filter-pill {
+  color: #475569 !important;
+}
+
+.light .filter-pill:hover {
+  color: #0f172a !important;
+  background-color: rgba(15, 23, 42, 0.06) !important;
+}
+
+.light .filter-pill.active {
+  background-color: #4f46e5 !important;
+  color: #ffffff !important;
+}
+
+.light .tab-pill.active,
+.light .btn-primary {
+  color: #ffffff !important;
+}
+
+.light .code-preview-box {
+  color: #1e293b !important;
+}
+
+.light .form-input,
+.light .form-select,
+.light .form-textarea {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+.light .form-input:focus,
+.light .form-select:focus,
+.light .form-textarea:focus {
+  border-color: #6366f1 !important;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15) !important;
+}
+
+.light .btn-secondary,
+.light .btn-ghost,
+.light .theme-toggle-btn,
+.light .tab-pill:not(.active),
+.light .tag {
+  background-color: #f1f5f9 !important;
+  border-color: rgba(15, 23, 42, 0.1) !important;
+  color: #334155 !important;
+}
+
+.light .sidebar-link:hover {
+  background: rgba(15, 23, 42, 0.04) !important;
+  color: #0f172a !important;
+}
+
+.light .sidebar-link.active {
+  background: rgba(99, 102, 241, 0.1) !important;
+  color: #4f46e5 !important;
+}
+
+.light .text-indigo-400,
+.light .text-indigo-300,
+.light .sidebar-link.active .sidebar-link-icon {
+  color: #4f46e5 !important;
+}
+
+.light .text-emerald-400 {
+  color: #059669 !important;
+}
+
+.light .text-amber-400 {
+  color: #d97706 !important;
+}
+
+.light .text-rose-400 {
+  color: #dc2626 !important;
+}
+
+.light ::-webkit-scrollbar-track {
+  background: #f1f5f9 !important;
+}
+
+.light ::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.15) !important;
+}
+
+.light .viva-report-header,
+.light .mobile-workspace-nav {
+  background-color: #f1f5f9 !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  color: #0f172a !important;
+}
+
+.light .mobile-workspace-pill:not(.active),
+.light .sidebar-link:not(.active) {
+  color: #475569 !important;
+}
+
+.light .mobile-workspace-pill:not(.active):hover {
+  color: #0f172a !important;
+  background-color: rgba(15, 23, 42, 0.05) !important;
+}
+
+.light .mobile-workspace-pill.active {
+  background-color: rgba(99, 102, 241, 0.12) !important;
+  border-color: rgba(99, 102, 241, 0.35) !important;
+  color: #4f46e5 !important;
+}
+
+.light .tree-dir-row {
+  color: #0f172a !important;
+}
+
+.light .tree-row:hover {
+  background: rgba(15, 23, 42, 0.05) !important;
+}
+
+.light .data-table thead tr {
+  background: #f8fafc !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  color: #475569 !important;
+}
+
+.light .data-table tbody tr {
+  border-color: rgba(15, 23, 42, 0.06) !important;
+}
+
+.light .data-table tbody tr:hover {
+  background: rgba(99, 102, 241, 0.04) !important;
+}

@@ -1,0 +1,66 @@
+<nav class="navbar">
+  <div class="container-max-7xl">
+    <div class="navbar-inner">
+      <!-- Logo -->
+      <div class="flex items-center">
+        <a href="/" data-link class="brand-link">
+          <div class="brand-badge">
+            <span data-icon="shield" class="icon-lg"></span>
+          </div>
+          <span class="brand-text">
+            Project Defense <span class="text-gradient" style="font-weight: 800;">AI</span>
+          </span>
+        </a>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <div class="nav-links">
+        <a href="/analyze" data-link class="nav-link">Problem</a>
+        <a href="/dashboard" data-link id="nav-solution-link" class="nav-link">Solution</a>
+        <a href="/features" data-link class="nav-link">Features</a>
+      </div>
+
+      <!-- Desktop Buttons -->
+      <div class="nav-actions">
+        <button
+          type="button"
+          id="nav-theme-btn"
+          class="theme-toggle-btn"
+          title="Toggle Display Theme"
+        >
+          <span id="nav-theme-icon" class="icon-md"></span>
+        </button>
+
+        <div id="nav-auth-section" class="flex items-center gap-4"></div>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button
+        type="button"
+        id="nav-mobile-toggle"
+        class="nav-mobile-toggle"
+        aria-label="Toggle Menu"
+      >
+        <span id="nav-mobile-icon" data-icon="menu" class="icon-xl"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="nav-mobile-drawer" class="nav-mobile-drawer hidden">
+    <a href="/analyze" data-link class="nav-mobile-link">Problem</a>
+    <a href="/dashboard" data-link id="nav-mobile-solution-link" class="nav-mobile-link">Solution</a>
+    <a href="/features" data-link class="nav-mobile-link">Features</a>
+
+    <div class="nav-mobile-divider">
+      <div class="nav-mobile-theme-row">
+        <span class="text-slate-300" style="font-size: 0.875rem; font-weight: 500;">Display Theme</span>
+        <button type="button" id="nav-mobile-theme-btn" class="btn btn-secondary btn-sm">
+          <span id="nav-mobile-theme-icon" class="icon-sm"></span>
+          <span id="nav-mobile-theme-label">Light Mode</span>
+        </button>
+      </div>
+      <div id="nav-mobile-auth-section"></div>
+    </div>
+  </div>
+</nav>
